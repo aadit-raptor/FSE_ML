@@ -155,7 +155,7 @@ jobs:
           CI: "1"
           PYTHON: python
           E2E_SENTRY_DSN: http://e2e@localhost:3999/1
-      - uses: actions/upload-artifact@v4
+      - uses: actions/upload-artifact@v7
         if: failure()
         with:
           name: playwright-report
